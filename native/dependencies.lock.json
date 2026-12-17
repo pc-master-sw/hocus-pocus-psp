@@ -1,0 +1,7 @@
+{
+  "hocusnative-pyra": {
+    "url": "https://github.com/micha2358/HocusNative-Pyra.git",
+    "commit": "c1793600c7b7cf7ab4021ee41ca4f2d0377f7e55",
+    "use": "SDL2 adaptation of Hocus Native; MIT"
+  }
+}

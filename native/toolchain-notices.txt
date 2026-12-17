@@ -1,0 +1,9 @@
+sdl2
+sdl2-mixer
+libmodplug
+libogg
+libvorbis
+pspsdk
+libpspvram
+pspgl
+newlib
